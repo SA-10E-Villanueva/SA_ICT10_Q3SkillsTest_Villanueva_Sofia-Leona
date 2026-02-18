@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- PyScript -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <title>INTRAMS | Create Account</title>
+
+<!--I added CSS-->
+    <style>
+            body{
+      		font-family: Tahoma;
+          background-image: url(https://i.pinimg.com/1200x/5e/01/d6/5e01d68218437a6fc631bf5cd7566c9f.jpg);
+      		}
+    </style>
+    
+</head>
+
+<body class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4" style="width: 350px;">
+        <h3 class="text-center mb-4"><b>.✦ ݁˖CREATE ACCOUNT</b></h3>
+
+        <form>
+            <div class="mb-3">
+                <!---I added a place to put and verify the username if it fits all requirements needed-->
+                <input type="text" id="user" class="form-control" placeholder="Enter your username"> 
+            </div>
+
+            <!--- I added a place to put and verify the password-->
+            <div class="mb-3">
+                <input type="password" id="pass" class="form-control" placeholder="Enter your password">
+            </div>
+
+            <!--- I added a button to click to get the output-->
+            <div class="d-grid">
+                <input type="button" py-click="account_creation" value="SIGN UP" class="btn btn-signup">
+            </div>
+        </form>
+
+        <div id="output" class="mt-3 text-center"></div> 
+    </div>
+
+    <py-script src="main.py"></py-script> 
+</body>
+</html>
